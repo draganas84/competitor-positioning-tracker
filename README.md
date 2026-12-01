@@ -40,6 +40,9 @@ page, whether it sits in the headline, and how each theme scores.
 
 ![Positioning matrix](docs/matrix-2026-11.png)
 
+View the reports live: [positioning matrix](https://draganas84.github.io/competitor-positioning-tracker/reports/matrix-2026-11.html) ·
+[change report](https://draganas84.github.io/competitor-positioning-tracker/reports/changes-2026-11.html) · [battlecard](https://draganas84.github.io/competitor-positioning-tracker/reports/battlecard-2026-11.html)
+
 From [the change report](reports/changes-2026-11.md) and [the matrix](reports/matrix-2026-11.md):
 
 - **Kestrel rewrote its headline** from range to "Privacy-first occupancy sensing with radar" and added
