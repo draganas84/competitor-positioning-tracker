@@ -55,7 +55,7 @@ def main():
         for s in re.split(r"(?<=[.!?])\s+(?=[A-Z\[])", text.strip()):
             if not s:
                 continue
-            if "—" in s:
+            if "\u2014" in s:
                 fails.append(("BC-04", "Em dash", s))
             ids = [i.strip() for m in MARK.findall(s) for i in m.split(",")]
             for i in ids:
