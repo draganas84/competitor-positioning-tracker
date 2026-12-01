@@ -1,0 +1,58 @@
+{
+  "competitor": "nordvik",
+  "name": "Nordvik Vision",
+  "url": "https://nordvik-vision.example/count",
+  "month": "2026-11",
+  "captured": "2026-12-01",
+  "sha256": "f1150606d97d511c",
+  "blocks": [
+    {
+      "tag": "title",
+      "text": "Nordvik Count | Nordvik Vision"
+    },
+    {
+      "tag": "h1",
+      "text": "The most accurate people counter"
+    },
+    {
+      "tag": "p",
+      "text": "Nordvik Count uses edge AI vision to count people with 98% accuracy, now in offices as well as stores."
+    },
+    {
+      "tag": "a",
+      "text": "Book a demo"
+    },
+    {
+      "tag": "h2",
+      "text": "98% counting accuracy"
+    },
+    {
+      "tag": "p",
+      "text": "Our AI model counts people in crowded spaces, including groups walking side by side."
+    },
+    {
+      "tag": "h2",
+      "text": "Anonymized at the edge"
+    },
+    {
+      "tag": "p",
+      "text": "Images are processed on the device and deleted immediately. Only counts are sent. GDPR compliant."
+    },
+    {
+      "tag": "h2",
+      "text": "New: workplace occupancy"
+    },
+    {
+      "tag": "p",
+      "text": "Desk and meeting room occupancy for hybrid offices, with the same accuracy as our retail counters."
+    },
+    {
+      "tag": "h2",
+      "text": "Built for retail analytics"
+    },
+    {
+      "tag": "p",
+      "text": "Footfall, conversion rate, and queue length in one dashboard."
+    }
+  ]
+}

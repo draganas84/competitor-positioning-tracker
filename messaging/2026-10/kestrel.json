@@ -1,0 +1,48 @@
+{
+  "competitor": "kestrel",
+  "month": "2026-10",
+  "claims": [
+    {
+      "id": "KES-01",
+      "theme": "range_coverage",
+      "claim": "Covers more floor space, so fewer sensors",
+      "quote": "Kestrel Radar 60 covers more floor space per sensor, so you install fewer devices.",
+      "proof": "none"
+    },
+    {
+      "id": "KES-02",
+      "theme": "range_coverage",
+      "claim": "Detects people up to 10 m away",
+      "quote": "Detects people up to 10 m away.",
+      "proof": "number"
+    },
+    {
+      "id": "KES-03",
+      "theme": "integration",
+      "claim": "Native BACnet/IP, no gateway",
+      "quote": "Connects to building management systems over BACnet/IP, with no gateway needed.",
+      "proof": "none"
+    },
+    {
+      "id": "KES-04",
+      "theme": "certification",
+      "claim": "CE and FCC certified",
+      "quote": "CE and FCC certified, so one product ships to Europe and North America.",
+      "proof": "certification"
+    },
+    {
+      "id": "KES-05",
+      "theme": "cloud_analytics",
+      "claim": "Cloud occupancy analytics",
+      "quote": "Occupancy analytics in the cloud",
+      "proof": "none"
+    },
+    {
+      "id": "KES-06",
+      "theme": "price",
+      "claim": "Cloud from €4 per sensor per month",
+      "quote": "from €4 per sensor per month.",
+      "proof": "number"
+    }
+  ]
+}

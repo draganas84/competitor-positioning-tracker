@@ -1,0 +1,41 @@
+{
+  "competitor": "nordvik",
+  "month": "2026-10",
+  "claims": [
+    {
+      "id": "NOR-01",
+      "theme": "accuracy",
+      "claim": "The most accurate people counter",
+      "quote": "The most accurate people counter",
+      "proof": "none"
+    },
+    {
+      "id": "NOR-02",
+      "theme": "accuracy",
+      "claim": "98% counting accuracy with edge AI vision",
+      "quote": "count people with 98% accuracy",
+      "proof": "number"
+    },
+    {
+      "id": "NOR-03",
+      "theme": "people_counting",
+      "claim": "Counts groups in crowded spaces",
+      "quote": "Our AI model counts people in crowded spaces, including groups walking side by side.",
+      "proof": "none"
+    },
+    {
+      "id": "NOR-04",
+      "theme": "privacy",
+      "claim": "Images processed on device and deleted; GDPR compliant",
+      "quote": "Images are processed on the device and deleted immediately. Only counts are sent. GDPR compliant.",
+      "proof": "certification"
+    },
+    {
+      "id": "NOR-05",
+      "theme": "retail_analytics",
+      "claim": "Footfall, conversion, and queue length dashboard",
+      "quote": "Footfall, conversion rate, and queue length in one dashboard.",
+      "proof": "none"
+    }
+  ]
+}

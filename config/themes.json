@@ -1,0 +1,14 @@
+{
+  "stationary_detection": "Detects people who sit still",
+  "privacy": "No cameras, no images, anonymized data",
+  "people_counting": "Counts people, not just presence",
+  "workplace": "Office desk and meeting room occupancy",
+  "accuracy": "Counting or detection accuracy claims",
+  "range_coverage": "Range or floor area per sensor",
+  "integration": "BMS protocols and wiring (Modbus, BACnet, outputs)",
+  "wireless_install": "Battery power, wireless, fast installation",
+  "price": "Hardware price or subscription cost",
+  "cloud_analytics": "Dashboards and analytics software",
+  "certification": "Regulatory certifications and markets",
+  "retail_analytics": "Footfall, conversion, and queue metrics"
+}

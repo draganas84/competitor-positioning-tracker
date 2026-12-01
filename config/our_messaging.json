@@ -1,0 +1,62 @@
+{
+  "product": "Acme Sensing AR60",
+  "source": "datasheet-to-launch-kit positioning (DS-AR60 Revision 1.2)",
+  "claims": [
+    {
+      "id": "ACME-01",
+      "theme": "stationary_detection",
+      "claim": "Detects a seated person from breathing alone, up to 5 m",
+      "placement": "hero",
+      "fact": "F07"
+    },
+    {
+      "id": "ACME-02",
+      "theme": "privacy",
+      "claim": "No camera, no images; processing on the sensor",
+      "placement": "hero",
+      "fact": "F05"
+    },
+    {
+      "id": "ACME-03",
+      "theme": "people_counting",
+      "claim": "Counts up to 8 people in a 6 × 6 m zone",
+      "placement": "section",
+      "fact": "F06"
+    },
+    {
+      "id": "ACME-08",
+      "theme": "workplace",
+      "claim": "Meeting room and desk occupancy for smart offices",
+      "placement": "section",
+      "fact": "F12"
+    },
+    {
+      "id": "ACME-04",
+      "theme": "accuracy",
+      "claim": "95 % counting accuracy with up to 5 people, internal tests",
+      "placement": "section",
+      "fact": "F28"
+    },
+    {
+      "id": "ACME-05",
+      "theme": "integration",
+      "claim": "RS-485 Modbus RTU, up to 32 devices per bus, presence output",
+      "placement": "section",
+      "fact": "F21"
+    },
+    {
+      "id": "ACME-06",
+      "theme": "range_coverage",
+      "claim": "Presence up to 8 m for a moving person",
+      "placement": "section",
+      "fact": "F07"
+    },
+    {
+      "id": "ACME-07",
+      "theme": "certification",
+      "claim": "CE and RoHS; FCC pending, expected Q2 2027",
+      "placement": "section",
+      "fact": "F39"
+    }
+  ]
+}

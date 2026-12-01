@@ -1,0 +1,74 @@
+{
+  "competitor": "kestrel",
+  "name": "Kestrel Sensing",
+  "url": "https://kestrel-sensing.example/radar-60",
+  "month": "2026-11",
+  "captured": "2026-12-01",
+  "sha256": "f3dbcff48ff39563",
+  "blocks": [
+    {
+      "tag": "title",
+      "text": "Kestrel Radar 60 | Kestrel Sensing"
+    },
+    {
+      "tag": "h1",
+      "text": "Privacy-first occupancy sensing with radar"
+    },
+    {
+      "tag": "p",
+      "text": "Kestrel Radar 60 now counts people and detects presence without cameras, across more floor space per sensor."
+    },
+    {
+      "tag": "a",
+      "text": "Request a quote"
+    },
+    {
+      "tag": "h2",
+      "text": "New: people counting"
+    },
+    {
+      "tag": "p",
+      "text": "Firmware 3.0 adds people counting for up to 6 people per zone."
+    },
+    {
+      "tag": "h2",
+      "text": "Privacy-first"
+    },
+    {
+      "tag": "p",
+      "text": "No cameras and no images. Ideal for offices where employees object to cameras."
+    },
+    {
+      "tag": "h2",
+      "text": "Range that cuts installation cost"
+    },
+    {
+      "tag": "p",
+      "text": "Detects people up to 10 m away. One sensor can cover an open-plan area that needs two or three PIR sensors."
+    },
+    {
+      "tag": "h2",
+      "text": "Native BACnet"
+    },
+    {
+      "tag": "p",
+      "text": "Connects to building management systems over BACnet/IP, with no gateway needed."
+    },
+    {
+      "tag": "h2",
+      "text": "Certified for global projects"
+    },
+    {
+      "tag": "p",
+      "text": "CE and FCC certified, so one product ships to Europe and North America."
+    },
+    {
+      "tag": "h2",
+      "text": "Kestrel Cloud dashboard"
+    },
+    {
+      "tag": "p",
+      "text": "Occupancy analytics in the cloud, now from €3 per sensor per month."
+    }
+  ]
+}

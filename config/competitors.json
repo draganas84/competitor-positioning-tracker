@@ -1,0 +1,11 @@
+{
+  "our_product": "Acme Sensing AR60",
+  "competitors": [
+    {"id": "kestrel", "name": "Kestrel Sensing", "product": "Kestrel Radar 60",
+     "url": "https://kestrel-sensing.example/radar-60", "fixture": "kestrel.html"},
+    {"id": "brightfield", "name": "Brightfield Labs", "product": "Sentra P2",
+     "url": "https://brightfield-labs.example/sentra-p2", "fixture": "brightfield.html"},
+    {"id": "nordvik", "name": "Nordvik Vision", "product": "Nordvik Count",
+     "url": "https://nordvik-vision.example/count", "fixture": "nordvik.html"}
+  ]
+}

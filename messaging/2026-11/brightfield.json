@@ -1,0 +1,48 @@
+{
+  "competitor": "brightfield",
+  "month": "2026-11",
+  "claims": [
+    {
+      "id": "BRI-01",
+      "theme": "price",
+      "claim": "Priced like a light switch",
+      "quote": "Occupancy sensing at the price of a light switch",
+      "proof": "none"
+    },
+    {
+      "id": "BRI-02",
+      "theme": "wireless_install",
+      "claim": "Battery-powered, installs in two minutes",
+      "quote": "battery-powered sensor you can install in two minutes",
+      "proof": "number"
+    },
+    {
+      "id": "BRI-03",
+      "theme": "wireless_install",
+      "claim": "Up to 5-year battery life over LoRaWAN",
+      "quote": "Runs on batteries for up to 5 years and connects over LoRaWAN.",
+      "proof": "number"
+    },
+    {
+      "id": "BRI-04",
+      "theme": "accuracy",
+      "claim": "PIR wakes radar, fewer false triggers",
+      "quote": "PIR wakes the radar only when needed, which saves battery and reduces false triggers.",
+      "proof": "none"
+    },
+    {
+      "id": "BRI-05",
+      "theme": "price",
+      "claim": "From €39 per sensor",
+      "quote": "From €39 per sensor",
+      "proof": "number"
+    },
+    {
+      "id": "BRI-06",
+      "theme": "integration",
+      "claim": "New wired version with Modbus RTU",
+      "quote": "A new wired version connects over Modbus RTU for building automation projects.",
+      "proof": "none"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "competitor": "brightfield",
+  "name": "Brightfield Labs",
+  "url": "https://brightfield-labs.example/sentra-p2",
+  "month": "2026-11",
+  "captured": "2026-12-01",
+  "sha256": "39457853afed3a44",
+  "blocks": [
+    {
+      "tag": "title",
+      "text": "Sentra P2 | Brightfield Labs"
+    },
+    {
+      "tag": "h1",
+      "text": "Occupancy sensing at the price of a light switch"
+    },
+    {
+      "tag": "p",
+      "text": "Sentra P2 combines PIR and radar in a battery-powered sensor you can install in two minutes."
+    },
+    {
+      "tag": "a",
+      "text": "Buy now"
+    },
+    {
+      "tag": "h2",
+      "text": "Wireless, no electrician"
+    },
+    {
+      "tag": "p",
+      "text": "Runs on batteries for up to 5 years and connects over LoRaWAN. No cables, no electrician."
+    },
+    {
+      "tag": "h2",
+      "text": "PIR plus radar"
+    },
+    {
+      "tag": "p",
+      "text": "PIR wakes the radar only when needed, which saves battery and reduces false triggers."
+    },
+    {
+      "tag": "h2",
+      "text": "Priced for every room"
+    },
+    {
+      "tag": "p",
+      "text": "From €39 per sensor, so you can equip every meeting room, not just the big ones."
+    },
+    {
+      "tag": "h2",
+      "text": "Now with Modbus"
+    },
+    {
+      "tag": "p",
+      "text": "A new wired version connects over Modbus RTU for building automation projects."
+    }
+  ]
+}

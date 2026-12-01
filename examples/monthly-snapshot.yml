@@ -1,0 +1,32 @@
+# Monthly snapshot and change report on GitHub Actions.
+# To enable: put real competitor URLs in config/competitors.json, then copy this file to
+# .github/workflows/monthly-snapshot.yml. It runs on the 1st of every month and commits the new snapshot
+# and change report. The model steps (messaging map, matrix, battlecard) run afterwards in Claude Code.
+name: Monthly competitor snapshot
+on:
+  schedule:
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Snapshot and diff
+        run: |
+          THIS=$(date +%Y-%m)
+          PREV=$(date -d "$(date +%Y-%m-01) -1 month" +%Y-%m)
+          python3 scripts/snapshot.py --month "$THIS"
+          python3 scripts/diff_snapshots.py --from "$PREV" --to "$THIS" --out "reports/changes-$THIS.md"
+      - name: Commit
+        run: |
+          git config user.name "competitor-tracker"
+          git config user.email "competitor-tracker@users.noreply.github.com"
+          git add snapshots reports
+          git commit -m "Competitor snapshot $(date +%Y-%m)" || echo "No changes"
+          git push
